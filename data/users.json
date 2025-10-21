@@ -1,0 +1,10 @@
+{
+  "admin": {
+    "nombre": "admin",
+    "es_admin": true
+  },
+  "visitante": {
+    "nombre": "visitante",
+    "es_admin": false
+  }
+}

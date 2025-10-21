@@ -1,0 +1,21 @@
+{
+  "nombre": "Prueba",
+  "ruta": "Prueba.json",
+  "primer_bloque": "block_0001.json",
+  "papelera": false,
+  "tamaño": 28,
+  "fechas": {
+    "creacion": "2025-10-21T15:38:02.215186",
+    "modificacion": null,
+    "eliminacion": null
+  },
+  "owner": "admin",
+  "permisos": {
+    "lectura": [
+      "admin"
+    ],
+    "escritura": [
+      "admin"
+    ]
+  }
+}
